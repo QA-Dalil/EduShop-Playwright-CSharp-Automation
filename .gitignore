@@ -1,0 +1,26 @@
+# Visual Studio and build output
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+
+# Generated execution artifacts
+TestResults/
+playwright-report/
+test-results/
+traces/
+screenshots/
+*.log
+*.tmp
+
+# Private local configuration and saved sessions
+.env
+.env.*
+!.env.example
+.playwright/.auth/
+playwright/.auth/
+.auth/
+*storageState*.json
+*storage-state*.json
+*.local.runsettings
